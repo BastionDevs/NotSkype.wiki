@@ -5,3 +5,4 @@ Welcome to the NotSkype wiki!
 * [Our YouTube](https://youtube.com/@bastionsg)
 * Downloads
 * Historical Releases
+* [Discord server](https://discord.gg/4YHDzk24sk)
